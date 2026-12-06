@@ -96,4 +96,4 @@ All three files were tested on MySQL 8.4. All names and phone numbers in the sam
 - In the sample data, one payment (204) is linked to two memberships, so a summary that adds up payments per member counts it twice.
 
 ## Team
-Database course project, Umm Al-Qura University: **Manar Turki Ahmed** (relational schema design and MySQL implementation), Basmah Elsayed, Dina Ali and Danah Almaghamsi.
+Umm Al-Qura University, Database course project. **Manar Turki Ahmed** (relational schema design), Basmah Elsayed (system scenario), Dina Ali (system scenario), Danah Almaghamsi (ER diagram design). All four members implemented the database in MySQL and wrote queries.
